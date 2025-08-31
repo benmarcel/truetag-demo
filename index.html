@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrueTag: Blockchain Product Authentication & Anti-Counterfeiting</title>
+  <meta name="description"
+    content="Verify products with blockchain-powered tags. TrueTag helps manufacturers and retailers fight counterfeiting, protect their brand, and build consumer trust.">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "TrueTag",
+      "description": "Blockchain-powered product authentication for manufacturers and retailers."
+    }
+    </script>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <!-- <meta name="theme-color" content="#1d4ed8" /> -->
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./dist/output.css">
+</head>
+
+<body>
+  <div class="min-h-screen bg-background">
+  <!-- site header for navigation and site logo -->
+  <header class="bg-card border-b border-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <a class="flex items-center space-x-2" href="/">
+          <!-- site logo -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="h-8 w-8 text-primary">
+            <path
+              d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z">
+            </path>
+          </svg>
+          <span class="text-xl font-bold text-black">TrueTag</span>
+        </a>
+        <div class="flex items-center space-x-4">
+          <!-- site navigation links -->
+          <nav class="space-x-2">
+            <a class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-accent hover:text-foreground h-9 rounded-md px-3"
+              href="/login.html">Login</a>
+            <a class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 bg-primary text-foreground hover:bg-primary/90 h-9 rounded-md px-3"
+              href="/register">Register</a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="flex-1">
+    <div class="min-h-screen">
+      <section class="bg-gradient-to-br from-primary via-secondary to-primary text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-shield mx-auto h-20 w-20 mb-6" aria-hidden="true" role="img"
+            aria-label="Secure shield icon representing TrueTag's anti-counterfeiting technology.">
+            <path
+              d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z">
+            </path>
+          </svg>
+          <h1 class="text-5xl font-bold mb-6">TrueTag</h1>
+          <p class="text-xl mb-8 opacity-90">Verify the bag, not the user. </p>
+          <p class="text-lg mb-10 max-w-2xl mx-auto opacity-80">Blockchain-powered product authentication for
+            manufacturers and retailers. Generate secure tags, verify authenticity, and protect your brand.</p>
+          <div class="space-x-4 gap-2">
+            <a class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2  bg-secondary text-foreground hover:bg-primary/90 h-11 rounded-md px-8"
+              href="/register">Get Started</a>
+            <a class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 border border-input hover:bg-accent hover:text-foreground h-11 rounded-md px-8"
+              href="/scan.html">Verify Product</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-20 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 class="text-3xl font-bold text-center mb-12">How TrueTag Works</h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="text-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-package mx-auto h-12 w-12 text-primary mb-4" aria-hidden="true" role="img"
+                aria-label="An icon of a package to represent generating unique product tags.">
+                <path
+                  d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z">
+                </path>
+                <path d="M12 22V12"></path>
+                <path d="m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.7 7"></path>
+                <path d="m7.5 4.27 9 5.15"></path>
+              </svg>
+              <h3 class="text-xl font-semibold mb-3">1. Generate Tags</h3>
+              <p class="text-muted-foreground">Manufacturers create unique blockchain-verified tags for their products
+              </p>
+            </div>
+            <div class="text-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-scan mx-auto h-12 w-12 text-primary mb-4" aria-hidden="true" role="img"
+                aria-label="A scan icon for product verification.">
+                <path d="M3 7V5a2 2 0 0 1 2-2h2"></path>
+                <path d="M17 3h2a2 2 0 0 1 2 2v2"></path>
+                <path d="M21 17v2a2 2 0 0 1-2 2h-2"></path>
+                <path d="M7 21H5a2 2 0 0 1-2-2v-2"></path>
+              </svg>
+              <h3 class="text-xl font-semibold mb-3">2. Scan &amp; Verify</h3>
+              <p class="text-muted-foreground">Retailers and consumers scan QR codes to instantly verify authenticity
+              </p>
+            </div>
+            <div class="text-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-users mx-auto h-12 w-12 text-primary mb-4" aria-hidden="true" role="img"
+                aria-label="An icon of a group of people to represent building customer trust.">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+              <h3 class="text-xl font-semibold mb-3">3. Build Trust</h3>
+              <p class="text-muted-foreground">Create transparency and trust throughout your supply chain</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  </div>
+  <!-- <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () =>
+          navigator.serviceWorker.register("/sw.js")
+        );
+      } -->
+  </script>
+</body>
+
+</html>
